@@ -61,20 +61,116 @@ Minha trajetória também passa por experiência na área administrativa — con
 
 ---
 
-## 🧩 Maratona de Programação I (MP1) · UNIFEI
+# 🚀 Projetos
 
-Em MP1, trabalho com problemas em C e C++ em que a escolha da estrutura de dados muda a solução inteira. No Beecrowd 1340, por exemplo, a entrada só mostra quais valores entram e saem. Meu código acompanha as operações com uma pilha, uma fila e uma fila de prioridade e descarta cada hipótese quando a retirada observada deixa de fazer sentido. [Ver a solução do 1340](https://github.com/JeffersonBragaa/Maratona-de-Programacao/blob/main/01_LISTAS/LISTA_04/1340.cpp)
+> Uso meus projetos não apenas como portfólio, mas principalmente como laboratório para experimentar arquitetura, tecnologia, integração e resolução de problemas reais.
 
-| Tema | O que estudei e onde aparece |
-|---|---|
-| Fundamentos, STL e ordenação | As listas começam com entrada e saída, aritmética e manipulação de strings em C. Em C++, usei pilha para verificar o balanceamento de parênteses e trabalhei com comparadores para ordenar por mais de um critério. [Parênteses](https://github.com/JeffersonBragaa/Maratona-de-Programacao/blob/main/01_LISTAS/LISTA_03/1068.cpp) · [Ordenação de camisetas](https://github.com/JeffersonBragaa/Maratona-de-Programacao/blob/main/01_LISTAS/LISTA_04/1258.cpp) |
-| Busca e modelagem de grafos | Na caverna, cada célula livre é um vértice e a BFS encontra a saída em camadas. No problema de componentes conexos, uma DFS com pilha reúne os vértices alcançáveis antes de iniciar outra busca. [BFS na grade](https://github.com/JeffersonBragaa/Maratona-de-Programacao/blob/main/03_ALGORITMOS/BFS_DFS/a.cpp) · [DFS no 1082](https://github.com/JeffersonBragaa/Maratona-de-Programacao/blob/main/01_LISTAS/LISTA_05/1082.cpp) |
-| Caminhos mínimos com Dijkstra | No exemplo de aula, a fila de prioridade escolhe o próximo vértice. Quando aparece um caminho mais curto, atualizo a distância e o predecessor. Isso permite reconstruir a rota até o destino. [Implementação com reconstrução de caminho](https://github.com/JeffersonBragaa/Maratona-de-Programacao/blob/main/03_ALGORITMOS/DIJKSTRA/dijkstra-aula.cpp) |
-| Conectividade | Estudei como Tarjan usa a ordem de visita, a pilha e os valores de *low-link* para identificar componentes fortemente conexas em grafos dirigidos. No simulado, estudei o uso de DFS para identificar pontes. Com Union-Find, acompanhei a união de grupos com compressão de caminho e união por tamanho. [Tarjan](https://github.com/JeffersonBragaa/Maratona-de-Programacao/blob/main/03_ALGORITMOS/TARJAN/aula.cpp) · [Pontes no simulado](https://github.com/JeffersonBragaa/Maratona-de-Programacao/blob/main/02_SIMULADOS_E_PROVAS/SIMULADO_02/j.cpp) · [Union-Find](https://github.com/JeffersonBragaa/Maratona-de-Programacao/blob/main/03_ALGORITMOS/UNION_FIND/aula.cpp) |
-| Geometria e busca binária | No par de pontos mais próximo, divido os pontos por coordenada e examino a faixa junto à divisória. Em *Dividindo a Coca*, uso o volume de um tronco de cone para decidir se a próxima altura deve ser maior ou menor. A disciplina também abordou orientação, fecho convexo, interseção de segmentos e precisão numérica. [Par mais próximo](https://github.com/JeffersonBragaa/Maratona-de-Programacao/blob/main/03_ALGORITMOS/GEOMETRIA_COMPUTACIONAL/01_par_mais_proximo.cpp) · [Busca binária sobre a altura](https://github.com/JeffersonBragaa/Maratona-de-Programacao/blob/main/01_LISTAS/LISTA_06/1549.cpp) |
-| Programação dinâmica | Comparei memoização e tabulação no problema das moedas. Na subsequência crescente máxima (LIS), guardo o melhor comprimento que termina em cada posição. Na matriz, guardo a maior soma que chega a cada célula. No problema da mochila 0/1, a decisão depende dos itens já considerados e da capacidade disponível. [Moedas](https://github.com/JeffersonBragaa/Maratona-de-Programacao/tree/main/SIM_03/DIA_02) · [LIS](https://github.com/JeffersonBragaa/Maratona-de-Programacao/blob/main/03_ALGORITMOS/PROGRAMACAO_DINAMICA/lis.cpp) · [Caminho em matriz](https://github.com/JeffersonBragaa/Maratona-de-Programacao/blob/main/03_ALGORITMOS/PROGRAMACAO_DINAMICA/matrix.cpp) · [Mochila](https://github.com/JeffersonBragaa/Maratona-de-Programacao/blob/main/SIM_03/DIA_05/1286.cpp) |
+<table>
+<tr>
 
-O repositório reúne oito listas de exercícios, simulados, *warmups* avaliativos e laboratórios em HTML. Uso as visualizações para acompanhar como os valores mudam a cada passo e depois voltar à linha correspondente no C++. [Listas 01–08](https://github.com/JeffersonBragaa/Maratona-de-Programacao/tree/main/01_LISTAS) · [Avaliações em sala](https://github.com/JeffersonBragaa/Maratona-de-Programacao/tree/main/07_AVALIACOES_EM_SALA) · [Laboratórios visuais](https://github.com/JeffersonBragaa/Maratona-de-Programacao/tree/main/04_VISUALIZACOES_HTML)
+<td width="50%" valign="top">
+
+### 🐳 Full Stack Dockerizado
+
+Projeto para entender na prática como estruturar uma aplicação separando front-end, back-end e banco de dados, cada um em containers próprios.
+
+**Tecnologias**
+`Angular` `Node.js` `Express` `PostgreSQL` `Docker` `Docker Compose`
+
+**Objetivo**
+Investigar a comunicação entre serviços, a persistência de dados e a configuração dos containers. A baixa de estoque também serve de estudo de QA para conferir o saldo depois de uma venda aceita ou recusada.
+
+🔗 **[Ver projeto](https://github.com/JeffersonBragaa/sistema-dockerizado)**
+
+</td>
+
+<td width="50%" valign="top">
+
+### 🎬 Repositório Versátil de Filmes e Séries
+
+Aplicação full-stack usada como laboratório de desenvolvimento web, autenticação, integração de dados e IA — com uma camada de **análise de perfil usando IA**, que interpreta filmes/séries assistidos e marcados como interesse para gerar recomendações.
+
+**Tecnologias**
+`Next.js` `TypeScript` `JSON` `TMDB` `OpenAI API`
+
+**Destaques**
+- Integração com TMDB
+- Autenticação, cookies e Bcrypt
+- Middleware
+- Perfil de usuário + análise via IA
+
+🔗 **[Ver projeto](https://github.com/JeffersonBragaa/projeto-final)**
+
+</td>
+
+</tr>
+<tr>
+
+<td width="50%" valign="top">
+
+### 📦 Sistema de Estoque
+
+Aplicação web voltada para pequenos negócios, com foco em gerenciamento de produtos e estoque.
+
+**Tecnologias**
+`Next.js` `TypeScript` `Supabase` `Vercel`
+
+**Destaques**
+- App Router, TypeScript strict
+- Autenticação e CRUD
+- Controle de estoque
+- Interface voltada para pequenos empreendedores
+
+🔗 **[Ver projeto](https://github.com/JeffersonBragaa/Controle-de-estoque)**
+
+</td>
+
+<td width="50%" valign="top">
+
+### 🐍 Estudos em Python
+
+Repositório com estudos e implementações desenvolvidos ao longo da formação: POO, MVC, Tkinter, estruturação de aplicações e exercícios de lógica.
+
+**Tecnologias**
+`Python`
+
+Representa parte importante da evolução com **Python e fundamentos de programação**.
+
+🔗 **[Ver repositório](https://github.com/JeffersonBragaa/Programacao-Orientada-a-Objetos-POO-)**
+
+</td>
+
+</tr>
+<tr>
+
+<td width="50%" valign="top">
+
+### 🧪 QA Knowledge Base
+
+Projeto experimental para estruturar conhecimento técnico de **QA e regras de negócio**, transformando informações espalhadas em uma base organizada: regras, fluxos, casos de teste, bugs, evidências e relatórios.
+
+**Próximo passo:** preparar a estrutura para receber **RAG e agentes de IA**, após consolidar a organização do conhecimento.
+
+`Markdown` `JSON` `IA` `RAG` `QA`
+
+**Em andamento** · Organização de regras de negócio, cenários e evidências.
+
+</td>
+
+<td width="50%" valign="top">
+
+### 🤖 IA aplicada a QA
+
+Laboratório pessoal para estudar como **IA pode participar de processos reais de engenharia de software**, unindo IA + conhecimento técnico + testes + engenharia de software.
+
+`AI Agents` `Knowledge Base` `QA Automation` `Prompt Engineering` `RAG`
+
+**Em estudo** · Aplicações de agentes e recuperação de conhecimento para QA.
+
+</td>
+
+</tr>
+</table>
 
 ---
 
@@ -266,119 +362,6 @@ Não é o foco atual, mas faz parte da minha formação:
 
 ---
 
-# 🚀 Projetos
-
-> Uso meus projetos não apenas como portfólio, mas principalmente como laboratório para experimentar arquitetura, tecnologia, integração e resolução de problemas reais.
-
-<table>
-<tr>
-
-<td width="50%" valign="top">
-
-### 🐳 Full Stack Dockerizado
-
-Projeto para entender na prática como estruturar uma aplicação separando front-end, back-end e banco de dados, cada um em containers próprios.
-
-**Tecnologias**
-`Angular` `Node.js` `Express` `PostgreSQL` `Docker` `Docker Compose`
-
-**Objetivo**
-Investigar a comunicação entre serviços, a persistência de dados e a configuração dos containers. A baixa de estoque também serve de estudo de QA para conferir o saldo depois de uma venda aceita ou recusada.
-
-🔗 **[Ver projeto](https://github.com/JeffersonBragaa/sistema-dockerizado)**
-
-</td>
-
-<td width="50%" valign="top">
-
-### 🎬 Repositório Versátil de Filmes e Séries
-
-Aplicação full-stack usada como laboratório de desenvolvimento web, autenticação, integração de dados e IA — com uma camada de **análise de perfil usando IA**, que interpreta filmes/séries assistidos e marcados como interesse para gerar recomendações.
-
-**Tecnologias**
-`Next.js` `TypeScript` `JSON` `TMDB` `OpenAI API`
-
-**Destaques**
-- Integração com TMDB
-- Autenticação, cookies e Bcrypt
-- Middleware
-- Perfil de usuário + análise via IA
-
-🔗 **[Ver projeto](https://github.com/JeffersonBragaa/projeto-final)**
-
-</td>
-
-</tr>
-<tr>
-
-<td width="50%" valign="top">
-
-### 📦 Sistema de Estoque
-
-Aplicação web voltada para pequenos negócios, com foco em gerenciamento de produtos e estoque.
-
-**Tecnologias**
-`Next.js` `TypeScript` `Supabase` `Vercel`
-
-**Destaques**
-- App Router, TypeScript strict
-- Autenticação e CRUD
-- Controle de estoque
-- Interface voltada para pequenos empreendedores
-
-🔗 **[Ver projeto](https://github.com/JeffersonBragaa/Controle-de-estoque)**
-
-</td>
-
-<td width="50%" valign="top">
-
-### 🐍 Estudos em Python
-
-Repositório com estudos e implementações desenvolvidos ao longo da formação: POO, MVC, Tkinter, estruturação de aplicações e exercícios de lógica.
-
-**Tecnologias**
-`Python`
-
-Representa parte importante da evolução com **Python e fundamentos de programação**.
-
-🔗 **[Ver repositório](https://github.com/JeffersonBragaa/Programacao-Orientada-a-Objetos-POO-)**
-
-</td>
-
-</tr>
-<tr>
-
-<td width="50%" valign="top">
-
-### 🧪 QA Knowledge Base
-
-Projeto experimental para estruturar conhecimento técnico de **QA e regras de negócio**, transformando informações espalhadas em uma base organizada: regras, fluxos, casos de teste, bugs, evidências e relatórios.
-
-**Próximo passo:** preparar a estrutura para receber **RAG e agentes de IA**, após consolidar a organização do conhecimento.
-
-`Markdown` `JSON` `IA` `RAG` `QA`
-
-**Em andamento** · Organização de regras de negócio, cenários e evidências.
-
-</td>
-
-<td width="50%" valign="top">
-
-### 🤖 IA aplicada a QA
-
-Laboratório pessoal para estudar como **IA pode participar de processos reais de engenharia de software**, unindo IA + conhecimento técnico + testes + engenharia de software.
-
-`AI Agents` `Knowledge Base` `QA Automation` `Prompt Engineering` `RAG`
-
-**Em estudo** · Aplicações de agentes e recuperação de conhecimento para QA.
-
-</td>
-
-</tr>
-</table>
-
----
-
 # 🎓 Formação & Estudos
 
 <details>
@@ -462,16 +445,11 @@ Base acadêmica complementar, sem ser o foco profissional atual:
 
 <td width="50%" valign="top">
 
-### 🧩 Algoritmos & Programação Competitiva
+### 🧩 Maratona de Programação I · UNIFEI
 
-Uso **C e C++** para fortalecer:
+Em MP1, pratiquei estruturas de dados, grafos, geometria e programação dinâmica em **C e C++**. No Beecrowd 1340, comparei pilha, fila e fila de prioridade para identificar a estrutura pelas retiradas. Com Dijkstra, usei predecessores para reconstruir o caminho de menor custo.
 
-- Algoritmos e Estruturas de Dados
-- Resolução de problemas
-- Raciocínio lógico
-- Análise de complexidade
-
-Estudo ligado à preparação para a **Maratona de Programação** (Beecrowd, OBI, ICPC).
+[Exercício 1340](https://github.com/JeffersonBragaa/Maratona-de-Programacao/blob/main/01_LISTAS/LISTA_04/1340.cpp) · [Dijkstra](https://github.com/JeffersonBragaa/Maratona-de-Programacao/blob/main/03_ALGORITMOS/DIJKSTRA/dijkstra-aula.cpp) · [Listas, simulados e laboratórios](https://github.com/JeffersonBragaa/Maratona-de-Programacao)
 
 </td>
 
