@@ -47,7 +47,7 @@ Perfil pessoal do GitHub
 
 ## 👨‍💻 Sobre mim
 
-Sou estudante de **Sistemas de Informação na UNIFEI** e atuo profissionalmente com **suporte e qualidade de software**, migrando o foco cada vez mais para **QA estruturado** e, em seguida, **backend e engenharia de software**.
+Sou **Analista de QA na GF Innovation** e estudante de **Sistemas de Informação na UNIFEI**. Minha trajetória começou no suporte, investigando problemas relatados por usuários. Hoje atuo com qualidade de software e também desenvolvo projetos de backend.
 
 No trabalho, tenho contato direto com o produto e com os problemas reais dos usuários: do **primeiro atendimento até a investigação e validação das soluções** — reproduzindo bugs, analisando requisições de API, acompanhando fluxos de dados e testando em ambientes de homologação e produção.
 
@@ -58,6 +58,119 @@ Fora do foco principal, também construí base acadêmica em disciplinas como **
 Minha trajetória também passa por experiência na área administrativa — contratos, processos e documentação — o que me deu uma visão orientada a eficiência operacional e me ajuda a analisar sistemas não só do lado técnico, mas também do lado do negócio.
 
 > **Construir, testar, quebrar e entender. É assim que eu gosto de aprender software.**
+
+---
+
+# 🚀 Projetos
+
+> Uso meus projetos não apenas como portfólio, mas principalmente como laboratório para experimentar arquitetura, tecnologia, integração e resolução de problemas reais.
+
+<table>
+<tr>
+
+<td width="50%" valign="top">
+
+### 🐳 Full Stack Dockerizado
+
+Projeto para entender na prática como estruturar uma aplicação separando front-end, back-end e banco de dados, cada um em containers próprios.
+
+**Tecnologias**
+`Angular` `Node.js` `Express` `PostgreSQL` `Docker` `Docker Compose`
+
+**Objetivo**
+Investigar a comunicação entre serviços, a persistência de dados e a configuração dos containers. A baixa de estoque também serve de estudo de QA para conferir o saldo depois de uma venda aceita ou recusada.
+
+🔗 **[Ver projeto](https://github.com/JeffersonBragaa/sistema-dockerizado)**
+
+</td>
+
+<td width="50%" valign="top">
+
+### 🎬 Repositório Versátil de Filmes e Séries
+
+Aplicação full-stack usada como laboratório de desenvolvimento web, autenticação, integração de dados e IA — com uma camada de **análise de perfil usando IA**, que interpreta filmes/séries assistidos e marcados como interesse para gerar recomendações.
+
+**Tecnologias**
+`Next.js` `TypeScript` `JSON` `TMDB` `OpenAI API`
+
+**Destaques**
+- Integração com TMDB
+- Autenticação, cookies e Bcrypt
+- Middleware
+- Perfil de usuário + análise via IA
+
+🔗 **[Ver projeto](https://github.com/JeffersonBragaa/projeto-final)**
+
+</td>
+
+</tr>
+<tr>
+
+<td width="50%" valign="top">
+
+### 📦 Sistema de Estoque
+
+Aplicação web voltada para pequenos negócios, com foco em gerenciamento de produtos e estoque.
+
+**Tecnologias**
+`Next.js` `TypeScript` `Supabase` `Vercel`
+
+**Destaques**
+- App Router, TypeScript strict
+- Autenticação e CRUD
+- Controle de estoque
+- Interface voltada para pequenos empreendedores
+
+🔗 **[Ver projeto](https://github.com/JeffersonBragaa/Controle-de-estoque)**
+
+</td>
+
+<td width="50%" valign="top">
+
+### 🐍 Estudos em Python
+
+Repositório com estudos e implementações desenvolvidos ao longo da formação: POO, MVC, Tkinter, estruturação de aplicações e exercícios de lógica.
+
+**Tecnologias**
+`Python`
+
+Representa parte importante da evolução com **Python e fundamentos de programação**.
+
+🔗 **[Ver repositório](https://github.com/JeffersonBragaa/Programacao-Orientada-a-Objetos-POO-)**
+
+</td>
+
+</tr>
+<tr>
+
+<td width="50%" valign="top">
+
+### 🧪 QA Knowledge Base
+
+Projeto experimental para estruturar conhecimento técnico de **QA e regras de negócio**, transformando informações espalhadas em uma base organizada: regras, fluxos, casos de teste, bugs, evidências e relatórios.
+
+**Próximo passo:** preparar a estrutura para receber **RAG e agentes de IA**, após consolidar a organização do conhecimento.
+
+`Markdown` `JSON` `IA` `RAG` `QA`
+
+**Em andamento** · Organização de regras de negócio, cenários e evidências.
+
+</td>
+
+<td width="50%" valign="top">
+
+### 🤖 IA aplicada a QA
+
+Laboratório pessoal para estudar como **IA pode participar de processos reais de engenharia de software**, unindo IA + conhecimento técnico + testes + engenharia de software.
+
+`AI Agents` `Knowledge Base` `QA Automation` `Prompt Engineering` `RAG`
+
+**Em estudo** · Aplicações de agentes e recuperação de conhecimento para QA.
+
+</td>
+
+</tr>
+</table>
 
 ---
 
@@ -249,119 +362,6 @@ Não é o foco atual, mas faz parte da minha formação:
 
 ---
 
-# 🚀 Projetos
-
-> Uso meus projetos não apenas como portfólio, mas principalmente como laboratório para experimentar arquitetura, tecnologia, integração e resolução de problemas reais.
-
-<table>
-<tr>
-
-<td width="50%" valign="top">
-
-### 🎬 Repositório Versátil de Filmes e Séries
-
-Aplicação full-stack usada como laboratório de desenvolvimento web, autenticação, integração de dados e IA — com uma camada de **análise de perfil usando IA**, que interpreta filmes/séries assistidos e marcados como interesse para gerar recomendações.
-
-**Tecnologias**
-`Next.js` `TypeScript` `Node.js` `PostgreSQL` `Docker`
-
-**Destaques**
-- Integração com TMDB
-- Autenticação, cookies e Bcrypt
-- Middleware
-- Perfil de usuário + análise via IA
-
-🔗 **[Ver projeto](https://github.com/JeffersonBragaa/projeto-final)**
-
-</td>
-
-<td width="50%" valign="top">
-
-### 🐳 Full Stack Dockerizado
-
-Projeto para entender na prática como estruturar uma aplicação separando front-end, back-end e banco de dados, cada um em containers próprios.
-
-**Tecnologias**
-`Angular` `Node.js` `Express` `PostgreSQL` `Docker` `Docker Compose`
-
-**Objetivo**
-Ir além do CRUD: comunicação entre serviços, persistência de dados, variáveis de ambiente e estrutura de aplicações full-stack.
-
-🔗 **[Ver projeto](https://github.com/JeffersonBragaa/sistema-dockerizado)**
-
-</td>
-
-</tr>
-<tr>
-
-<td width="50%" valign="top">
-
-### 📦 Sistema de Estoque
-
-Aplicação web voltada para pequenos negócios, com foco em gerenciamento de produtos e estoque.
-
-**Tecnologias**
-`Next.js` `TypeScript` `Supabase` `Vercel`
-
-**Destaques**
-- App Router, TypeScript strict
-- Autenticação e CRUD
-- Controle de estoque
-- Interface voltada para pequenos empreendedores
-
-🔗 **[Ver projeto](https://github.com/JeffersonBragaa/Controle-de-estoque)**
-
-</td>
-
-<td width="50%" valign="top">
-
-### 🐍 Estudos em Python
-
-Repositório com estudos e implementações desenvolvidos ao longo da formação: POO, MVC, Tkinter, estruturação de aplicações e exercícios de lógica.
-
-**Tecnologias**
-`Python`
-
-Representa parte importante da evolução com **Python e fundamentos de programação**.
-
-🔗 **[Ver repositório](https://github.com/JeffersonBragaa/Programa-o-Orientada-a-Objetos-POO-)**
-
-</td>
-
-</tr>
-<tr>
-
-<td width="50%" valign="top">
-
-### 🧪 QA Knowledge Base
-
-Projeto experimental para estruturar conhecimento técnico de **QA e regras de negócio**, transformando informações espalhadas em uma base organizada: regras, fluxos, casos de teste, bugs, evidências e relatórios.
-
-**Próximo passo:** preparar a estrutura para receber **RAG e agentes de IA**, após consolidar a organização do conhecimento.
-
-`Markdown` `JSON` `IA` `RAG` `QA`
-
-🔗 **[Projeto em Andamento](LINK_DO_REPOSITORIO_QA)**
-
-</td>
-
-<td width="50%" valign="top">
-
-### 🤖 IA aplicada a QA
-
-Laboratório pessoal para estudar como **IA pode participar de processos reais de engenharia de software**, unindo IA + conhecimento técnico + testes + engenharia de software.
-
-`AI Agents` `Knowledge Base` `QA Automation` `Prompt Engineering` `RAG`
-
-🔗 **[Projeto em Andamento](LINK_DO_REPOSITORIO_IA)**
-
-</td>
-
-</tr>
-</table>
-
----
-
 # 🎓 Formação & Estudos
 
 <details>
@@ -445,16 +445,11 @@ Base acadêmica complementar, sem ser o foco profissional atual:
 
 <td width="50%" valign="top">
 
-### 🧩 Algoritmos & Programação Competitiva
+### 🧩 Maratona de Programação I · UNIFEI
 
-Uso **C e C++** para fortalecer:
+Em MP1, pratiquei estruturas de dados, grafos, geometria e programação dinâmica em **C e C++**. No Beecrowd 1340, comparei pilha, fila e fila de prioridade para identificar a estrutura pelas retiradas. Com Dijkstra, usei predecessores para reconstruir o caminho de menor custo.
 
-- Algoritmos e Estruturas de Dados
-- Resolução de problemas
-- Raciocínio lógico
-- Análise de complexidade
-
-Estudo ligado à preparação para a **Maratona de Programação** (Beecrowd, OBI, ICPC).
+[Exercício 1340](https://github.com/JeffersonBragaa/Maratona-de-Programacao/blob/main/01_LISTAS/LISTA_04/1340.cpp) · [Dijkstra](https://github.com/JeffersonBragaa/Maratona-de-Programacao/blob/main/03_ALGORITMOS/DIJKSTRA/dijkstra-aula.cpp) · [Listas, simulados e laboratórios](https://github.com/JeffersonBragaa/Maratona-de-Programacao)
 
 </td>
 
@@ -482,7 +477,7 @@ Estudo ligado à preparação para a **Maratona de Programação** (Beecrowd, OB
 <a href="https://github.com/JeffersonBragaa">
   <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-<a href="htpps://www.linkedin.com/in/jefferson-vinicius-1b352a264">
+<a href="https://www.linkedin.com/in/jefferson-vinicius-1b352a264">
   <img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />
 </a>
 <a href="https://www.instagram.com/jefferson.braga_/">
